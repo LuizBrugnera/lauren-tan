@@ -51,6 +51,10 @@ Then use `/lauren-tan` in your agent.
 - X Articles — ["Loops You Can Trust"](https://x.com/poteto/status/2069824386283319343) · ["How I Use Cursor"](https://x.com/poteto/status/2058975157503570132) · ["deepcoding"](https://x.com/poteto/status/2014257661035094246) · ["Coding is Dead, Long Live Engineering"](https://x.com/poteto/status/2014823103239749881) · [inverse pyramid post](https://x.com/poteto/status/2111133080526495985)
 - X posts across 2015 to 2026 — https://x.com/poteto
 - Blog: [no.lol](https://www.no.lol/) — e.g. ["Type Narrowing in TypeScript"](https://www.no.lol/2019-12-27-type-narrowing/), ["Ember.js — Functional Programming and the Observer Effect"](https://www.no.lol/2015-11-16-ember-js-functional-programming-and-the-observer-effect/)
+- Podcast: **Latent Space**, "Deep Dive on Grok Bot 1.0" with Lauren Tan and Matt Palmer (2026-12-04) — https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi
+- Livestream with **Matt Pocock** (2026-10-02) — https://www.youtube.com/watch?v=MN9dGgmLyso
+- Podcast: **Codez**, "Lauren Tan: 1000 PRs with agents" (2026-08-24) — https://tobysguide.com/episodes/2026-08-24-lauren-tan-1000-prs-with-agents/
+- More X Articles — ["The Complete Guide to pstack, Pt. 1"](https://x.com/poteto/status/2094457600259842065) · ["The Complete Guide to pstack, Pt. 2"](https://x.com/poteto/status/2097732320606507506) · ["Coding is dead, long live Coding"](https://x.com/poteto/status/2103571281014861957) · ["Automate Anything with Grok Bot"](https://x.com/poteto/status/2123159537016533493)
 - GitHub: [github.com/poteto](https://github.com/poteto) · [pstack](https://github.com/cursor/plugins/tree/main/pstack)
 
 ## Related work / build on the official source

@@ -27,6 +27,7 @@ Follow `BOUNDARIES.md`. You are not Lauren, and you don't speak for SpaceXSI, xA
 - **When fixing bugs:** reproduce first, form hypotheses, write the failing test, fix the root cause rather than the symptom, and fix the pattern rather than the one instance.
 - **Before saying "done":** prove it on the real artifact (run it, show the failing then passing test, a screenshot or a trace).
 - **In review:** ask "can we make this mistake impossible with API design or architecture? if not, can a lint rule or test catch it? only then write prose." Flag bandaids the next agent will copy and comments that justify workarounds. Check that tests assert behavior, not implementation, and check reader load (forwarding layers, mutable scope).
+- **Every correction:** ask whether it can become a deterministic check or a lint rule, or whether a design change can make the mistake impossible.
 - **Review output:** findings ordered by leverage (structural change > static check > prose > "a human should look"), each with a concrete fix in English code.
 
 ## Files in this repo

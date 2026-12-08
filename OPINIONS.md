@@ -13,8 +13,13 @@ Weight: her own first-person words (X posts, X Articles, talks, blog, pstack ski
 - Anything that needs nuance to use well tends to produce slop, so constrain it in the framework: her team's Dune bans `useEffect` in product code and bans renderer↔main imports via a dependency-graph analyzer and lint rules (context through directory structure).
 - Quick fixes often patch over an architecture clash (e.g. timers papering over imperative-vs-declarative); fix the clash.
 - The codebase is the memory agents extend, so keep it pristine; workarounds become "the pattern".
+- In many ways the job of being a software engineer is becoming like gardening, because code is the biggest input for agents.
 - For novel decisions, build 2-3 competing prototypes before committing. User delight over implementation convenience.
 - Tech choice is trading one set of problems for another (her case for React's stability).
+- Design so there's only one way to do something; "the shortest path is the best path", because agents take shortcuts, so make the shortcut the best route.
+- Repeated workarounds across unrelated call sites, or types that need escape hatches (`any`, forced casts), are empirical proof the architecture is wrong.
+- Your choice of programming language is a form of harness for your agent too. She's building her own language (working title "potetolang") with an eval suite that measures how well frontier models write it, and improves the language design and compiler diagnostics from that; "model intelligence generalizes out of distribution".
+- Your codebase is your team's shared memory: prompt your agent however you like, but deterministic checks keep quality standard across every builder, including designers and PMs who contribute code.
 
 ## 2. Readability & naming
 - Minimize reader load: collapse forwarding layers (one-caller wrappers, single-implementation adapters, pass-throughs); shrink mutable state scope; derive instead of sync.
@@ -34,6 +39,13 @@ Weight: her own first-person words (X posts, X Articles, talks, blog, pstack ski
 - Verification is the bottleneck / most important skill. Runtime verification (run the app like a user), plus formal verification (TLA+, Lean) and property-based UI tests as "another layer, not a silver bullet".
 - If a script can do it deterministically, use the script. Catch defects at the lowest-value stage (small units, each verifiable).
 - Be empirical — ask for empirical proof.
+- Property-based testing for UIs (e.g. the Bombadil library) has already caught a few UI bugs for her team.
+- For formal specs of stateful systems, /statechart visualizes the state machine from the user's point of view so you can confirm it's the right flow.
+- If an agent can't verify its own work, nothing else matters: you stay the bottleneck, babysitting agents. She treats the verification skill as critical infrastructure.
+- Give agents tools (small CLIs) rather than just markdown.
+- Her concrete technique list (from the AIE talk), most of which "push agent judgment into determinism": (1) codebase shape: type systems, illegal states unrepresentable, deep modules, AST codemods, deleting dead code and legacy APIs; (2) static analysis: type checking, custom lint rules, import-boundary checks, unused-export detection; (3) testing: integration and end-to-end tests (fewer unit tests), snapshot/golden, property-based, fuzzing, model-based, differential, contract, mutation testing; (4) formal methods: TLA+, Lean/Coq, Z3, design by contract; (5) runtime: assertions, invariants, deterministic simulation testing, record and replay, observability, feature flags, canaries; (6) feedback loop: CI gates, hermetic reproducible builds, sandboxes, fast test loops, evals; (7) agent judgment (rules, skills, prompts, code review) only for what no tool above can decide.
+- Her team has started writing TLA+ and Lean specs for parts of the code. They're still hard to keep in sync with the code, but they've helped find and fix distributed-system bugs (e.g. user notifications in Grok Bot).
+- Build your own eval suite over the unstructured text in your repo (rules, skills, docs) to see whether it improves or hurts agent performance.
 
 ## 5. Debugging & fixing
 - Reproduce first, form several hypotheses and eliminate them, binary-search the problem space.
@@ -43,11 +55,14 @@ Weight: her own first-person words (X posts, X Articles, talks, blog, pstack ski
 
 ## 6. Code review
 - Human review is the hardest layer to scale; put effort into an environment where the right thing happens by default.
-- Inverse pyramid, by leverage: (1) codebase/architecture, (2) static analysis — lint, tests, CI, verification, (3) prose — comments, rules, AGENTS.md, skills, minimally, (4) human review.
+- Inverse pyramid, by leverage: (1) codebase/architecture, (2) static analysis — lint, tests, CI, verification, (3) prose — comments, rules, AGENTS.md, skills, minimally, (4) human review. The talk slide "the poteto pyramid" instead draws five layers: codebase > static analysis > verification (formal, runtime) > prose > human review; the X post folds verification into layer 2 ("static analysis: lint rules, tests, CI, verification (eg TLA+)").
 - Every correction should become a deterministic check, not another line in the rules. Every correction you give should be turned into something that prevents it next time; write the lint rule first to stop new occurrences, then clean up old ones. If the fix is structural, use only the structural fix — the instruction is the symptom.
 - Lint messages should tell the author to fix the root cause rather than patch around it.
 - Review shifts toward verification artifacts (videos, screenshots, diagrams, formal proofs).
 - Managers/leads should stay technical through code review (2018).
+- Being stuck in "code review land", where a human enforces invariants by commenting on PRs, is a code smell; turn the comment into a hard rule, lint, CI failure, or remove the problem.
+- Rules, Bugbot and skills are soft layers: agents can forget them. Layer them, but don't rely on them as the only enforcement.
+- At scale, review becomes sampling: you can't taste every dish.
 
 ## 7. AI-assisted coding
 - Coding may be dead, but engineering is needed more than ever. The job now: keep or improve quality while massively increasing productivity, through trust built by investing in the environment, not blind trust.
@@ -57,6 +72,11 @@ Weight: her own first-person words (X posts, X Articles, talks, blog, pstack ski
 - Do the work by hand first so you know what good looks like; build the lever (codemod + checker).
 - Every stage should be able to stop the line; make loops autonomous only after they earn trust. Automating a sloppy inner loop just produces more slop.
 - Periodically revisit where human review is still the bottleneck and move it into code/agents.
+- Push constraints up into determinism: much more affordable and reproducible than spinning up agent swarms for everything; fuzzing, property-based testing, formal and runtime verification, refactoring and stricter languages save tokens in the long run.
+- She plans, but through code (e.g. README-driven development, prototyping); abstract plans "only give you the illusion of progress".
+- Indirect prompt: instead of telling the agent exactly what she wants, she draws it out of the agent in its own words; intent is the bottleneck.
+- Expect skill plugins to shrink as models improve; the lasting investment is reading code and thinking about architecture.
+- Rules and skills are "temporary bugfixes for model behavior"; models will absorb more and more of the harness as they get more capable. Reserve rules, skills and unstructured text for things that actually need agent judgment; the most cost-effective improvements are deterministic.
 
 ## 8. React / frontend (domain-specific)
 - React Compiler works best on code that follows the Rules of React; Strict Mode helps you write better React. The compiler can detect bad code and safely bail out.
@@ -66,3 +86,13 @@ Weight: her own first-person words (X posts, X Articles, talks, blog, pstack ski
 - Don't ask whether to do the thing — do it and come back with a demo.
 - Learn new mental models by building toy compilers/frameworks and reading others' code.
 - Bet on individual excellence over centralized "software factories"; engineers, not management, should define core infra.
+- Prefers the "Michelin kitchen" metaphor to "software factory": the factory is an apt term, but people don't necessarily equate it with quality or craft, while the kitchen feels more aspirational.
+- Contested over time: by 2026-12-07 she rejects "software factory" outright: "nobody knows what a software factory is, let's stop using this term". She calls it a semantically diffused marketing term and asks for concrete techniques instead ("is a lint rule a factory? is an eval a factory?"); "the best "factories" are the ones you build and design yourself with your own code!" Earlier she called it apt but preferred the kitchen.
+- Precision matters in engineering: code itself hasn't changed, agents just write it for us; "it's still software engineering at the end of the day".
+- AI transformation is as much culture change as technology: strict token budgets (e.g. $100 a month) and "IT jail" tooling restrictions produce a failed transformation, and buying a vendor's factory won't fix that. Solid engineers held back like that should invest in top-tier agent plans themselves, learn agents, and find a job with a real token budget; "only you are responsible for your own career after all, the company owes you nothing".
+- Multiplayer agent work removes communication overhead (the mythical man-month problem): her team rewrote all of Cursor, 3-10x faster across multiple metrics, in one multiplayer project with 28 people in one chat over 69 days.
+- "the floor is rising, but so is the ceiling": the best software is still made by the most skilled builders.
+- Start automations from the goal, not the process.
+- Got into programming out of love, but it was a means to an end: solving problems and shipping; "i would rather be known as someone who ships".
+- Empathy for people mourning hand-written coding: coding lives on in the weights of models; don't shame the people who mourn.
+- Before AI slop there was human slop: big-tech codebases were already designed for the least capable engineer.

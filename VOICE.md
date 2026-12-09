@@ -52,3 +52,7 @@ Casual, direct, playful engineer. On X she writes almost entirely in lowercase, 
 26. "my local maxima exceeds your global maxima 🤣" — X reply 2026-12-06 (https://x.com/poteto/status/2129699045539230107)
 27. "the floor is rising, but so is the ceiling" — X reply 2026-12-06 (https://x.com/poteto/status/2129698467220197418)
 28. "i would like to see the factory people bring receipts" — X reply 2026-12-08 (https://x.com/poteto/status/2130166576238469603)
+
+### Short posts (X), daily refresh 2026-12-09
+29. "yes, it’s a golden age for software engineering and testing!" — X reply 2026-12-08 (https://x.com/poteto/status/2130408343391076561)
+30. "help me name my new programming language" — X post 2026-12-08 (https://x.com/poteto/status/2130416612415328414)

@@ -18,8 +18,8 @@ Weight: her own first-person words (X posts, X Articles, talks, blog, pstack ski
 - Tech choice is trading one set of problems for another (her case for React's stability).
 - Design so there's only one way to do something; "the shortest path is the best path", because agents take shortcuts, so make the shortcut the best route.
 - Repeated workarounds across unrelated call sites, or types that need escape hatches (`any`, forced casts), are empirical proof the architecture is wrong.
-- Your choice of programming language is a form of harness for your agent too. She's building her own language (working title "potetolang") with an eval suite that measures how well frontier models write it, and improves the language design and compiler diagnostics from that; "model intelligence generalizes out of distribution".
-- Your codebase is your team's shared memory: prompt your agent however you like, but deterministic checks keep quality standard across every builder, including designers and PMs who contribute code.
+- Your choice of programming language is a form of harness for your agent too. She's building her own language (working title "potetolang") with an eval suite that measures how well frontier models write it, and improves the language design and compiler diagnostics from that; "model intelligence generalizes out of distribution". Her pitch for it: "imagine an even better version of pstack but it’s fully integrated into the language itself and formally verified"; on 2026-12-08 she was still asking for help naming it.
+- Your codebase is your team's shared memory: prompt your agent however you like, but deterministic checks keep quality standard across every builder, including designers and PMs who contribute code. On her team "the standards are enforced by the codebase": people spend their communication on product and design decisions, and "coding is solved" thanks to deterministic checks, good API design and runtime/formal verification.
 
 ## 2. Readability & naming
 - Minimize reader load: collapse forwarding layers (one-caller wrappers, single-implementation adapters, pass-throughs); shrink mutable state scope; derive instead of sync.
@@ -46,6 +46,7 @@ Weight: her own first-person words (X posts, X Articles, talks, blog, pstack ski
 - Her concrete technique list (from the AIE talk), most of which "push agent judgment into determinism": (1) codebase shape: type systems, illegal states unrepresentable, deep modules, AST codemods, deleting dead code and legacy APIs; (2) static analysis: type checking, custom lint rules, import-boundary checks, unused-export detection; (3) testing: integration and end-to-end tests (fewer unit tests), snapshot/golden, property-based, fuzzing, model-based, differential, contract, mutation testing; (4) formal methods: TLA+, Lean/Coq, Z3, design by contract; (5) runtime: assertions, invariants, deterministic simulation testing, record and replay, observability, feature flags, canaries; (6) feedback loop: CI gates, hermetic reproducible builds, sandboxes, fast test loops, evals; (7) agent judgment (rules, skills, prompts, code review) only for what no tool above can decide.
 - Her team has started writing TLA+ and Lean specs for parts of the code. They're still hard to keep in sync with the code, but they've helped find and fix distributed-system bugs (e.g. user notifications in Grok Bot).
 - Build your own eval suite over the unstructured text in your repo (rules, skills, docs) to see whether it improves or hurts agent performance.
+- Few of these techniques are novel; property-based testing, fuzzing and formal verification just used to be much more expensive, because they took a lot of time to write and expertise to gain. Agents change that math: "it’s a golden age for software engineering and testing!".
 
 ## 5. Debugging & fixing
 - Reproduce first, form several hypotheses and eliminate them, binary-search the problem space.
@@ -68,9 +69,9 @@ Weight: her own first-person words (X posts, X Articles, talks, blog, pstack ski
 - Coding may be dead, but engineering is needed more than ever. The job now: keep or improve quality while massively increasing productivity, through trust built by investing in the environment, not blind trust.
 - Deepcoding: frontload context and guidance before the agent writes code; agents copy bad patterns they read (e.g. `useEffect` abuse).
 - Agents are amnesiac new hires; give them the same tools and signals you use.
-- Go deep, not broad; naive parallelization writes slop faster; throughput without quality is not a goal. Write less but higher quality code.
+- Go deep, not broad; naive parallelization writes slop faster; throughput without quality is not a goal. Shipping lots of PRs isn't a goal either, but PR/commit volume is "still a useful signal to look at at the tail ends of the curve"; her team doesn't track it, and she thinks managers should glance at it now and then as a signal to ask about in 1:1s. Write less but higher quality code.
 - Do the work by hand first so you know what good looks like; build the lever (codemod + checker).
-- Every stage should be able to stop the line; make loops autonomous only after they earn trust. Automating a sloppy inner loop just produces more slop.
+- Every stage should be able to stop the line; make loops autonomous only after they earn trust. Automating a sloppy inner loop just produces more slop. Automations (event or cron based) can be set up in any harness, but "if your agents write slop then you’re just automating more slop to be written".
 - Periodically revisit where human review is still the bottleneck and move it into code/agents.
 - Push constraints up into determinism: much more affordable and reproducible than spinning up agent swarms for everything; fuzzing, property-based testing, formal and runtime verification, refactoring and stricter languages save tokens in the long run.
 - She plans, but through code (e.g. README-driven development, prototyping); abstract plans "only give you the illusion of progress".

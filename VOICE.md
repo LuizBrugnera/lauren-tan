@@ -71,3 +71,4 @@ Casual, direct, playful engineer. On X she writes almost entirely in lowercase, 
 38. "I'm the factory." — same broadcast
 39. "if you want to learn anything, you should build it a thousand times." — same broadcast
 40. "building taste is like making a lot of mistakes" — same broadcast
+41. "it's really just an automated trigger, right, and that kicks off some kind of loop." — same broadcast (also in the @0xCodez re-cut, https://x.com/0xCodez/status/2131090266337755203)

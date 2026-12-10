@@ -56,3 +56,8 @@ Casual, direct, playful engineer. On X she writes almost entirely in lowercase, 
 ### Short posts (X), daily refresh 2026-12-09
 29. "yes, it’s a golden age for software engineering and testing!" — X reply 2026-12-08 (https://x.com/poteto/status/2130408343391076561)
 30. "help me name my new programming language" — X post 2026-12-08 (https://x.com/poteto/status/2130416612415328414)
+
+### Short posts (X), daily refresh 2026-12-10
+31. "sometimes you just gotta hit em with a “we need to go way faster. way, way, way, way, way, way faster. impress me. i believe in u big dawg”" — X post 2026-12-09 (https://x.com/poteto/status/2130563337302004007)
+32. "turns out computer science is not dead after all" — X post 2026-12-10 (https://x.com/poteto/status/2130820658011517434)
+33. "also, delusional goals work!" — X post 2026-12-09 (https://x.com/poteto/status/2130720250438230217)

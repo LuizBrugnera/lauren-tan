@@ -72,3 +72,8 @@ Casual, direct, playful engineer. On X she writes almost entirely in lowercase, 
 39. "if you want to learn anything, you should build it a thousand times." — same broadcast
 40. "building taste is like making a lot of mistakes" — same broadcast
 41. "it's really just an automated trigger, right, and that kicks off some kind of loop." — same broadcast (also in the @0xCodez re-cut, https://x.com/0xCodez/status/2131090266337755203)
+
+### Short posts (X), daily refresh 2026-12-11
+42. "a slow electron app is a skill issue tbh" — X reply 2026-12-11 (https://x.com/poteto/status/2131252096146227412)
+43. "people working at the frontier all seem like they have AI psychosis, that’s just a given. maybe have an open mind?" — X reply 2026-12-10 (https://x.com/poteto/status/2131094604867084360)
+44. "yes it’s just my prediction, I could certainly be wrong." — X reply 2026-12-10 (https://x.com/poteto/status/2131105826056409097)

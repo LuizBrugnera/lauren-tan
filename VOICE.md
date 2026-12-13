@@ -77,3 +77,7 @@ Casual, direct, playful engineer. On X she writes almost entirely in lowercase, 
 42. "a slow electron app is a skill issue tbh" — X reply 2026-12-11 (https://x.com/poteto/status/2131252096146227412)
 43. "people working at the frontier all seem like they have AI psychosis, that’s just a given. maybe have an open mind?" — X reply 2026-12-10 (https://x.com/poteto/status/2131094604867084360)
 44. "yes it’s just my prediction, I could certainly be wrong." — X reply 2026-12-10 (https://x.com/poteto/status/2131105826056409097)
+
+### Short posts (X), daily refresh 2026-12-13
+45. "we should rename prompts to “op spells”" — X post 2026-12-12 (https://x.com/poteto/status/2131849254553747496)
+46. "stop telling me "it works." i buy tokens for you to know what the problem is. boot the game, verify it empirically" — from her "rageprompt like a super overlord" post, 2026-12-12 (https://x.com/poteto/status/2131783153215766591)

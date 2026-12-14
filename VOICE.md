@@ -81,3 +81,7 @@ Casual, direct, playful engineer. On X she writes almost entirely in lowercase, 
 ### Short posts (X), daily refresh 2026-12-13
 45. "we should rename prompts to “op spells”" — X post 2026-12-12 (https://x.com/poteto/status/2131849254553747496)
 46. "stop telling me "it works." i buy tokens for you to know what the problem is. boot the game, verify it empirically" — from her "rageprompt like a super overlord" post, 2026-12-12 (https://x.com/poteto/status/2131783153215766591)
+
+### Short posts (X), daily refresh 2026-12-14
+47. "build things that only you can build" — X post 2026-12-13 (https://x.com/poteto/status/2132239697800048735)
+48. "learn more words" … "i was being genuine btw lmao" — X posts 2026-12-14 (https://x.com/poteto/status/2132279637657235527, https://x.com/poteto/status/2132279889122476512)

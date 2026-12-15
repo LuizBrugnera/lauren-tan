@@ -85,3 +85,6 @@ Casual, direct, playful engineer. On X she writes almost entirely in lowercase, 
 ### Short posts (X), daily refresh 2026-12-14
 47. "build things that only you can build" — X post 2026-12-13 (https://x.com/poteto/status/2132239697800048735)
 48. "learn more words" … "i was being genuine btw lmao" — X posts 2026-12-14 (https://x.com/poteto/status/2132279637657235527, https://x.com/poteto/status/2132279889122476512)
+
+### Short posts (X), daily refresh 2026-12-15
+49. "i have the same feeling for engineers, we have the curse of knowledge so we may sometimes prompt too specifically and actually stop the model from cooking" — X reply 2026-12-14 (https://x.com/poteto/status/2132373899623178489)

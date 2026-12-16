@@ -88,3 +88,8 @@ Casual, direct, playful engineer. On X she writes almost entirely in lowercase, 
 
 ### Short posts (X), daily refresh 2026-12-15
 49. "i have the same feeling for engineers, we have the curse of knowledge so we may sometimes prompt too specifically and actually stop the model from cooking" — X reply 2026-12-14 (https://x.com/poteto/status/2132373899623178489)
+
+### Short posts (X), daily refresh 2026-12-16
+50. "embrace the slop" … "it's one of my favorite ways to use agents too. ask them to swarm on a few prototypes and variations for whatever you're making: architecture, character designs, UI layouts, etc" — X post 2026-12-16 (https://x.com/poteto/status/2132991639727849748)
+51. "we used to say that react is a programming language masquerading as a UI library" — X reply 2026-12-16 (https://x.com/poteto/status/2132999256802046229)
+52. "good games take time/care/polish to make, i said this on my stream. let us cook" — X reply 2026-12-16 (https://x.com/poteto/status/2133022245236978067)
